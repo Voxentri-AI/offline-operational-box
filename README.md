@@ -6,7 +6,7 @@ Answers from your own manuals, step by step, even without internet.
 
 <img src="demo.gif" width="480" alt="Demo: a technician asks about a stopped compressor and gets safety steps, likely causes and the page of the manual">
 
-[Download this video with sound (MP4, about 2 MB)](demo.mp4?raw=true)
+[Download this video with sound (MP4, about 2 MB)](https://github.com/Voxentri-AI/offline-operational-box/raw/main/demo.mp4)
 
 ## The problem
 
